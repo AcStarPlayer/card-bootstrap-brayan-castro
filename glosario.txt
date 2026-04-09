@@ -1,0 +1,41 @@
+Bootstrap
+Framework CSS que trae componentes listos para diseño responsive.
+
+Card
+Componente visual que agrupa información dentro de un contenedor elegante.
+
+Container
+Elemento que organiza el contenido y controla márgenes.
+
+Grid System
+Sistema de columnas de Bootstrap para organizar layouts.
+row → fila
+col → columna
+
+Shadow
+Sombra aplicada a un elemento para dar profundidad.
+
+shadow
+shadow-lg
+
+Flexbox (d-flex)
+Sistema moderno para alinear elementos.
+
+d-flex
+justify-content-center
+align-items-center
+ 
+vh-100
+Altura del 100% del viewport (pantalla).
+
+btn
+Clase Bootstrap para crear botones.
+
+Hover
+Efecto visual cuando el mouse pasa sobre un elemento.
+
+CSS 
+Estilos propios que modifican Bootstrap para darle identidad.
+
+Responsive
+Diseño que se adapta a celular, tablet y computador.

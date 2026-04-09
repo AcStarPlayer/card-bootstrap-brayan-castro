@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>cardPerfil</title>
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  
+  <link rel="stylesheet" href="styles.css">
+
+</head>
+<body class="bg-body-tertiary d-flex justify-content-center align-items-center vh-100">
+
+    <div class="flip-card" id="cardPerfil">
+
+        <div class="flip-card-inner">
+        
+            <div class="card profile-card flip-front shadow">
+
+                <div class="card-body text-center">
+                    
+                    <img src="https://images.unsplash.com/photo-1527980965255-d3b416303d12"
+                        class="profile-img mb-3"
+                        alt="Perfil">
+                    <p></p>
+                    <h4 class="fw-bold">Brayan Castro</h4>
+                    <p></p>
+                    <p class="text-muted">Software Engineer</p>
+                    <p></p>
+                    <p class="description">
+                    Desarrollador Full Stack con formación en Ingeniería de Software y 
+                    experiencia práctica en la creación de aplicaciones web modernas, plataformas e-commerce y sistemas contables. 
+                    </p>
+                    <p></p>
+                    <div class="d-flex justify-content-center gap-2 mt-3">
+                    <br>
+                        <a href="mailto:bandresdev@gmail.com" class="btn custom-btn">email</a>
+                        <a href="https://github.com/AcStarPlayer?tab=repositories" target="_blank" class="btn custom-btn dark">GitHub</a>
+                        <a href="linkedin.com/in/bandresdev/?skipRedirect=true" target="_blank" class="btn custom-btn">Linkedin</a>
+                    </div>
+
+                </div>
+
+            </div>
+        
+            <!-- BACK -->
+            <div class="card profile-card flip-back shadow">
+                <div class="card-body text-center">
+
+                    <h5 class="fw-bold mb-3">Educación</h5>
+
+                    <div class="mb-3 text-start">
+
+                    <div class="d-flex justify-content-between">
+                        <strong>Generation Colombia</strong>
+                        <span class="date">mar 2026 - jun 2026</span>
+                    </div>
+
+                    <small class="text-muted">Bogotá D.C, Colombia</small><br>
+                    <span class="description">Bootcamp FullStack Java</span>
+
+                    </div>
+
+                    <div class="mb-3 text-start">
+
+                <div class="d-flex justify-content-between">
+                    <strong>Corporación Universitaria Iberoamericana</strong>
+                    <span class="date">ene 2023 - mar 2026</span>
+                </div>
+
+                <small class="text-muted">Bogotá D.C, Colombia</small><br>
+                <span class="description">Ingeniería de Software</span>
+
+                </div>
+
+                <div class="mb-3 text-start">
+
+                <div class="d-flex justify-content-between">
+                    <strong>SENA</strong>
+                    <span class="date">oct 2019 - mar 2022</span>
+                </div>
+
+                <small class="text-muted">Girón, Colombia</small><br>
+                <span class="description">Tecnología en Desarrollo de Videojuegos</span>
+
+                </div>
+
+                </div>
+            </div>
+
+        </div>
+
+    </div>     
+    
+    <script>
+        const card = document.getElementById("cardPerfil");
+
+            card.addEventListener("click", function () {
+                card.classList.toggle("flipped");
+        });
+    </script>
+    
+</body>
+</html>
